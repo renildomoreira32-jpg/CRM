@@ -41,8 +41,8 @@ Este é um **sistema de CRM desenvolvido em Django/Python**, com foco em **progr
 
 Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/crm-pontos-loja-demo.git
-cd crm-pontos-loja-demo
+git clone https://github.com/renildomoreira32-jpg/crm.git
+cd crm
 ```
 
 Crie o ambiente virtual e instale as dependências:
