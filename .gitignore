@@ -1,0 +1,37 @@
+# Ambiente virtual
+.venv/
+venv/
+ENV/
+
+# Arquivos de banco de dados
+*.sqlite3
+
+# Arquivos de configuração
+*.env
+.env.local
+.env.*
+
+# Cache e compilados
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# IDEs/Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Arquivos comprimidos
+*.zip
+*.tar
+*.gz
